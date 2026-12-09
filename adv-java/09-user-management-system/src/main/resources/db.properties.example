@@ -1,0 +1,4 @@
+db.username=root
+db.password=your_password
+db.url=jdbc:mysql://localhost:3306/ems_db
+db.driver=com.mysql.cj.jdbc.Driver
